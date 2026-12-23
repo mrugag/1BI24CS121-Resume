@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal resume and bio-data website for Marnungsang, a third-year B.Tech Computer Science and Engineering student at Bangalore Institute of Technology." />
+  <title>Marnungsang — Computer Science &amp; Engineering Undergraduate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>Marnungsang</span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
+          <li><a class="nav-link" href="biodata.html">Bio-data</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>Bangalore Institute of Technology · 3rd Year CSE</span>
+          </div>
+          <h1 class="hero-title">Marnungsang</h1>
+          <p class="hero-subtitle">Computer Science and Engineering Undergraduate</p>
+          <p class="hero-intro">
+            I am Marnungsang, a 3rd year CSE student studying in BIT. Outside of coding, I enjoy music, sports and movies.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="resume.html">View Resume &amp; Skills</a>
+            <a class="btn btn--secondary" href="biodata.html">Bio-data</a>
+            <a class="btn btn--secondary" href="contact.html">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="profile-frame">
+            <img
+              class="profile-img"
+              src="assets/profile.jpeg"
+              alt="Placeholder portrait for Marnungsang"
+              width="360"
+              height="360"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--compact" aria-label="Quick overview">
+      <div class="container">
+        <div class="overview-grid">
+          <article class="card card--interactive reveal">
+            <p class="overview-label">Education</p>
+            <h2 class="overview-value">B.Tech in CSE</h2>
+            <p class="overview-meta">Bangalore Institute of Technology · 5th Semester · CGPA 7.99</p>
+          </article>
+
+          <article class="card card--interactive reveal">
+            <p class="overview-label">Based In</p>
+            <h2 class="overview-value">Bengaluru, Karnataka</h2>
+            <p class="overview-meta">India · Expected Graduation 2028</p>
+          </article>
+
+          <article class="card card--interactive reveal">
+            <p class="overview-label">Languages</p>
+            <h2 class="overview-value">Multilingual</h2>
+            <p class="overview-meta">English, Hindi, Ao Naga, Nagamese</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="traits-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Beyond Academics</span>
+          <h2 id="traits-heading" class="section-title">Interests &amp; Strengths</h2>
+          <p class="section-subtitle">
+            Personal pursuits and core strengths that shape how I collaborate and learn.
+          </p>
+        </div>
+
+        <div class="traits-grid">
+          <article class="card card--interactive reveal">
+            <div class="trait-card-header">
+              <span class="trait-icon trait-icon--warm" aria-hidden="true">♪</span>
+              <h3 class="trait-card-title">Personal Interests</h3>
+            </div>
+            <ul class="pill-group">
+              <li class="pill">Music</li>
+              <li class="pill">Sports</li>
+              <li class="pill">Movies</li>
+            </ul>
+          </article>
+
+          <article class="card card--interactive reveal">
+            <div class="trait-card-header">
+              <span class="trait-icon trait-icon--teal" aria-hidden="true">✦</span>
+              <h3 class="trait-card-title">Key Strengths</h3>
+            </div>
+            <ul class="pill-group">
+              <li class="pill">Teamwork</li>
+              <li class="pill">Communication</li>
+              <li class="pill">Persistence</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Marnungsang · Bengaluru, Karnataka, India</p>
+      <ul class="footer-links">
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

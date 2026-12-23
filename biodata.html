@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal bio-data and declaration for Marnungsang, Computer Science and Engineering Undergraduate at Bangalore Institute of Technology." />
+  <title>Bio-data — Marnungsang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="brand-logo" href="index.html">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>Marnungsang</span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="resume.html">Resume</a></li>
+          <li><a class="nav-link is-active" href="biodata.html" aria-current="page">Bio-data</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-eyebrow">Personal Details</span>
+        <h1 class="page-title">Bio-data</h1>
+        <p class="page-lead">
+          Personal information, languages known, interests, strengths, and formal declaration.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="personal-info-heading">
+      <div class="container">
+        <div class="biodata-grid">
+          <article class="card reveal">
+            <h2 id="personal-info-heading" class="skill-group-title">Personal Information</h2>
+            <dl class="biodata-table">
+              <div class="biodata-row">
+                <dt class="biodata-key">Full Name</dt>
+                <dd class="biodata-val">Marnungsang</dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Title</dt>
+                <dd class="biodata-val">Computer Science and Engineering Undergraduate</dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Date of Birth</dt>
+                <dd class="biodata-val">30 April 2004</dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Gender</dt>
+                <dd class="biodata-val">Male</dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Nationality</dt>
+                <dd class="biodata-val">Indian</dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Languages</dt>
+                <dd class="biodata-val">English, Hindi, Ao Naga, Nagamese</dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Location</dt>
+                <dd class="biodata-val">Bengaluru, Karnataka, India</dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Email</dt>
+                <dd class="biodata-val">
+                  <a href="mailto:marnungsang20@gmail.com">marnungsang20@gmail.com</a>
+                </dd>
+              </div>
+              <div class="biodata-row">
+                <dt class="biodata-key">Phone</dt>
+                <dd class="biodata-val">
+                  <a href="tel:+919366884873">+91 93668 84873</a>
+                </dd>
+              </div>
+            </dl>
+          </article>
+
+          <div class="biodata-sidebar">
+            <article class="card reveal" style="margin-bottom: 1.5rem;">
+              <h2 class="skill-group-title">Personal Interests</h2>
+              <ul class="pill-group">
+                <li class="pill">Music</li>
+                <li class="pill">Sports</li>
+                <li class="pill">Movies</li>
+              </ul>
+            </article>
+
+            <article class="card reveal" style="margin-bottom: 1.5rem;">
+              <h2 class="skill-group-title">Strengths</h2>
+              <ul class="pill-group">
+                <li class="pill">Teamwork</li>
+                <li class="pill">Communication</li>
+                <li class="pill">Persistence</li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <h2 class="skill-group-title">Academic Summary</h2>
+              <p class="overview-meta" style="margin-bottom: 1rem;">
+                Currently pursuing B.Tech in Computer Science and Engineering (Fifth Semester, CGPA 7.99) at Bangalore Institute of Technology.
+              </p>
+              <a class="btn btn--secondary btn--small" href="resume.html">View Full Qualifications</a>
+            </article>
+          </div>
+        </div>
+
+        <article class="card declaration-card reveal" aria-labelledby="declaration-heading">
+          <h2 id="declaration-heading" class="skill-group-title">Declaration</h2>
+          <p class="declaration-text">
+            I hereby declare that the information provided above is true and accurate to the best of my knowledge and belief.
+          </p>
+          <div class="declaration-meta">
+            <p class="declaration-place">Place: Bengaluru</p>
+            <p class="declaration-sign">Marnungsang</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; Marnungsang · Bengaluru, Karnataka, India</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
